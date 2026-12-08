@@ -1,0 +1,12 @@
+Project name,Status,Start date,End date,Priority,Start value,End value,Progress,Attach file
+"[Template Engineering Docs]",Not started,11/23/2026,11/24/2026,Medium,0,100,0%,
+"Otentikasi (Login, Register & Ingat Saya)",Done,11/23/2026,12/01/2026,High,100,100,100%,
+"Onboarding Siswa (Pilih Kelas, Rombel & Semester)",Done,11/24/2026,11/25/2026,High,100,100,100%,
+"Beranda Siswa & Pelacakan Progres Membaca",Done,11/26/2026,12/01/2026,High,100,100,100%,
+"Modul Materi Pembelajaran (Kelas 10 & 11) + Link Google Form",Done,11/26/2026,12/01/2026,High,100,100,100%,
+"Profil Pengguna & Portofolio Karya Siswa",Done,11/28/2026,11/29/2026,Medium,100,100,100%,
+"Ujian CBT Pemantapan Siswa, Timer & Remedial",Done,11/29/2026,12/01/2026,High,100,100,100%,
+"Dashboard Admin & Manajemen Data Rombel",Done,11/26/2026,12/03/2026,Medium,100,100,100%,
+"Kontrol Ujian Admin, Bank Soal & Penugasan Remedial",Done,11/29/2026,12/01/2026,High,100,100,100%,
+"Statistik & Grafik Nilai Siswa (Chart.js)",Done,11/28/2026,12/01/2026,Medium,100,100,100%,
+"Rekap Laporan Nilai, Cetak A4 & Export Excel/CSV",Done,11/28/2026,12/01/2026,High,100,100,100%,
